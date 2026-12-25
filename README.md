@@ -73,12 +73,12 @@ Full strategy deck in [`09_Presentation/Pizza_Sales_Insights_and_Strategy.pptx`]
 ```
 
 ## Technologies Used
-- **Python** (Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL)
-- **SQL / MySQL** (Database design, Window functions, CTEs)
 - **Microsoft Excel** (Power Query, Pivot Tables, PivotCharts)
 - **Power BI** (DAX modeling, Interactive dashboards)
 - **Tableau** (Enterprise visual analytics)
-- **Microsoft PowerPoint** (Presentation) 
+- **Python** (Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL)
+- **SQL / MySQL** (Database design, Window functions, CTEs)
+- **Microsoft PowerPoint/Word** (Presentation) 
 - **Markdown** (Documentation)
 
 ## Run it
