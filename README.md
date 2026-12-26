@@ -28,14 +28,14 @@ The question behind it all: **which products, sizes, and time windows drive reve
 | Revenue & volume leaders | Thai Chicken (top revenue), Classic Deluxe (top volume) |
 | Lowest performer | Brie Carre (about 1% of units) |
 
+**First moves:** align kitchen staffing and delivery schedules around lunch/dinner peaks, feature top heroes (Thai Chicken, Classic Deluxe) with combo bundles to lift AOV, and rationalize ultra-low-demand items like Brie Carre to reduce waste.
+
 ## Menu & catalog scope
 | Dimension | Count | Notes |
 |---|---|---|
 | Pizza categories | 4 | Chicken, Veggie, Supreme, Classic |
 | Distinct pizzas | 32 | 6 Chicken, 9 Veggie, 9 Supreme, 8 Classic rows in the heatmap grid |
-| Pizza variants (name × size) | ~92 populated cells | Standard Small/Medium/Large matrices plus 2 extra-sizes |
-
-**First moves:** align kitchen staffing and delivery schedules around lunch/dinner peaks, feature top heroes (Thai Chicken, Classic Deluxe) with combo bundles to lift AOV, and rationalize ultra-low-demand items like Brie Carre to reduce waste.
+| Pizza variants (name × size) | 91 populated variants | Standard Small/Medium/Large matrices plus 2 extra sizes |
 
 ## Data cleaning at a glance
 Cleaned raw transactional data ([pizza_sales_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/01_Raw_data/pizza_sales_data.xlsx)) in Excel Power Query: dropped `pizza_ingredients`, standardized `pizza_size` (`S` → `Small`, `M` → `Medium`, `L` → `Large`, `XL` → `X-Large`, `XXL` → `XX-Large`), extracted `order_weeknum`, `order_day`, `order_month`, formatted `order_hour`, and added a `unique_orders` flag before exporting [pizza_sales_transformed_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/02_Transformed_data/pizza_sales_transformed_data.xlsx).
