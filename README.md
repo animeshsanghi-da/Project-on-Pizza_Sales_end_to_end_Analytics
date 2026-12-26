@@ -26,7 +26,7 @@ The question behind it all: **which products, sizes, and time windows drive reve
 | Average Pizzas per Order | 2.32 |
 | Peak operating windows | Lunch (12:00 PM – 2:00 PM) and Dinner (4:00 PM – 8:00 PM), highest on Thursday & Friday |
 | Revenue & volume leaders | Thai Chicken (top revenue), Classic Deluxe (top volume) |
-| Lowest performer | Brie Carre (<1% share) |
+| Lowest performer | Brie Carre (about 1% of units) |
 
 **First moves:** align kitchen staffing and delivery schedules around lunch/dinner peaks, feature top heroes (Thai Chicken, Classic Deluxe) with combo bundles to lift AOV, and rationalize ultra-low-demand items like Brie Carre to reduce waste.
 
@@ -51,7 +51,7 @@ Cleaned raw transactional data ([pizza_sales_data.xlsx](https://github.com/anime
 - **[Python EDA (Matplotlib & Seaborn)](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/07_Matplotlib/matplotlib_visualization.ipynb):** Utilized Jupyter Notebooks with pandas, numpy, matplotlib, and seaborn to execute programmatic data aggregations, heatmaps, and publication-quality plots, driving strategic recommendations on menu rationalization, combo bundling, and inventory optimization. The collage below shows a sample of these charts.
 ![Python Matplotlib EDA — collage](https://raw.githubusercontent.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/main/Images/dashboards/7_matplotlib_collage.png)
 
-- **[OpenPyXL report automation](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/08_Python_report_automation/generate_pizza_report.py):** Automated Excel executive report [pizza_sales_executive_report.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/08_Python_report_automation/pizza_sales_executive_report.xlsx) created utilizing pandas and openpyxl by programmatically ingesting data, applying professional formatting, injecting native formulas, and adjusting column widths.
+- **[OpenPyXL report automation](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/08_Python_report_automation/generate_pizza_report.py):** Automated Excel executive report [pizza_sales_executive_report.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/08_Python_report_automation/pizza_sales_executive_report.xlsx) created utilizing pandas and openpyxl by programmatically ingesting data, applying professional formatting, and adjusting column widths.
 ![Python OpenPyXL Executive Report](https://raw.githubusercontent.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/main/Images/dashboards/8_python_automation.png)
 
 ## Executive presentation & recommendations
@@ -77,7 +77,7 @@ Full strategy deck in [`09_Presentation/Pizza_Sales_Insights_and_Strategy.pptx`]
 - **Power BI** (DAX modeling, Interactive dashboards)
 - **Tableau** (Enterprise visual analytics)
 - **Python** (Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL)
-- **SQL / MySQL** (Database design, Window functions, CTEs)
+- **SQL / MySQL** (Database design)
 - **Microsoft PowerPoint/Word** (Presentation) 
 - **Markdown** (Documentation)
 
