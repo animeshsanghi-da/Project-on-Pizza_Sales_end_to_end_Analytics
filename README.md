@@ -28,6 +28,13 @@ The question behind it all: **which products, sizes, and time windows drive reve
 | Revenue & volume leaders | Thai Chicken (top revenue), Classic Deluxe (top volume) |
 | Lowest performer | Brie Carre (about 1% of units) |
 
+## Menu & catalog scope
+| Dimension | Count | Notes |
+|---|---|---|
+| Pizza categories | 4 | Chicken, Veggie, Supreme, Classic |
+| Distinct pizzas | 32 | 6 Chicken, 9 Veggie, 9 Supreme, 8 Classic rows in the heatmap grid |
+| Pizza variants (name × size) | ~92 populated cells | Standard Small/Medium/Large matrices plus 2 extra-sizes |
+
 **First moves:** align kitchen staffing and delivery schedules around lunch/dinner peaks, feature top heroes (Thai Chicken, Classic Deluxe) with combo bundles to lift AOV, and rationalize ultra-low-demand items like Brie Carre to reduce waste.
 
 ## Data cleaning at a glance
