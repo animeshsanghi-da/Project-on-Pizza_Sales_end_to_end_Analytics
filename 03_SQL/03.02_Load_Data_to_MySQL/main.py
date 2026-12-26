@@ -22,7 +22,7 @@ def load_data_to_mysql(file_path: str, table_name: str = "pizza_sales"):
         df.to_sql(
             name=table_name,
             con=engine,
-            if_exists="replace",  # Options: 'append', 'replace', or 'fail'
+            if_exists="append",  # Options: 'append', 'replace', or 'fail'
             index=False,
             chunksize=1000       # Uploads data in batches for high performance
         )
