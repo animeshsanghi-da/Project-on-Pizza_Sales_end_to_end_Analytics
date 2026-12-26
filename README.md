@@ -1,6 +1,7 @@
 # Pizza Sales Analytics: from raw transactions to business decisions
 
-[![Microsoft Excel](https://img.shields.io/badge/Spreadsheet-Excel%20%26%20Power%20Query-217346?logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/)
+[![Microsoft Excel](https://img.shields.io/badge/Spreadsheet-Excel-217346?logo=microsoft-excel&logoColor=white)](https://www.microsoft.com/)
+[![Power Query](https://img.shields.io/badge/ETL-Power%20Query-0078D4?logo=microsoft&logoColor=white)](https://learn.microsoft.com/power-query/)
 [![MySQL](https://img.shields.io/badge/SQL-MySQL-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Power BI](https://img.shields.io/badge/BI-Power%20BI-F2C811?logo=powerbi&logoColor=black)](https://powerbi.microsoft.com/)
 [![Tableau](https://img.shields.io/badge/Viz-Tableau-E97627?logo=tableau&logoColor=white)](https://www.tableau.com/)
@@ -13,7 +14,7 @@
 **Animesh Sanghi** | Business & Financial Data Analyst
 [LinkedIn](https://www.linkedin.com/in/animeshsanghi-da/) · [GitHub](https://github.com/animeshsanghi-da) · [animeshsanghi.da@gmail.com](mailto:animeshsanghi.da@gmail.com)
 
-Over 21k pizza restaurant orders (49,574 pizzas) analyzed end-to-end across Excel (Power Query & PivotCharts), MySQL, Python, Power BI, and Tableau, with automated executive reporting via OpenPyXL.
+Over 21k pizza restaurant orders (49,574 pizzas) analyzed end-to-end across Excel, MySQL, Python, Power BI, and Tableau, with automated executive reporting via OpenPyXL.
 The question behind it all: **which products, sizes, and time windows drive revenue, and where can operations be optimized?**
 
 ## What I found
@@ -38,7 +39,7 @@ The question behind it all: **which products, sizes, and time windows drive reve
 | Pizza variants (name × size) | 91 populated variants | Standard Small/Medium/Large matrices plus 2 extra sizes |
 
 ## Data cleaning at a glance
-Cleaned raw transactional data ([pizza_sales_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/01_Raw_data/pizza_sales_data.xlsx)) in Excel Power Query: dropped `pizza_ingredients`, standardized `pizza_size` (`S` → `Small`, `M` → `Medium`, `L` → `Large`, `XL` → `X-Large`, `XXL` → `XX-Large`), extracted `order_weeknum`, `order_day`, `order_month`, formatted `order_hour`, and added a `unique_orders` flag before exporting [pizza_sales_transformed_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/02_Transformed_data/pizza_sales_transformed_data.xlsx).
+Cleaned raw transactional data ([pizza_sales_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/01_Raw_data/pizza_sales_data.xlsx)) in Power BI's Power Query: dropped `pizza_ingredients`, standardized `pizza_size` (`S` → `Small`, `M` → `Medium`, `L` → `Large`, `XL` → `X-Large`, `XXL` → `XX-Large`), extracted `order_weeknum`, `order_day`, `order_month`, formatted `order_hour`, and added a `unique_orders` flag before exporting [pizza_sales_transformed_data.xlsx](https://github.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/blob/main/02_Transformed_data/pizza_sales_transformed_data.xlsx).
 ![Power Query Transformation](https://raw.githubusercontent.com/animeshsanghi-da/Project-on-Pizza_Sales_end_to_end_Analytics/main/Images/dashboards/2_power_query.png)
 
 ## Dashboard design
@@ -80,8 +81,8 @@ Full strategy deck in [`09_Presentation/Pizza_Sales_Insights_and_Strategy.pptx`]
 ```
 
 ## Technologies Used
-- **Microsoft Excel** (Power Query, Pivot Tables, PivotCharts)
-- **Power BI** (DAX modeling, Interactive dashboards)
+- **Microsoft Excel** (Pivot Tables, PivotCharts)
+- **Power BI** (Power Query, DAX modeling, Interactive dashboards)
 - **Tableau** (Enterprise visual analytics)
 - **Python** (Pandas, NumPy, Matplotlib, Seaborn, OpenPyXL)
 - **SQL / MySQL** (Database design)
@@ -90,7 +91,7 @@ Full strategy deck in [`09_Presentation/Pizza_Sales_Insights_and_Strategy.pptx`]
 
 ## Run it
 ```Bash
-# 1. Clean raw data in Excel Power Query -> 02_Transformed_data/pizza_sales_transformed_data.xlsx
+# 1. Clean raw data in Power BI's Power Query -> 02_Transformed_data/pizza_sales_transformed_data.xlsx
 # 2. Configure MySQL credentials in 03_SQL/03.02_Load_Data_to_MySQL/.env (from .env.example)
 # 3. Create schema using 03_SQL/03.01_Create_SQL_Schema.sql
 python 03_SQL/03.02_Load_Data_to_MySQL/main.py
